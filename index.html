@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🏎️ LUX MOTORS</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+        :root {
+            --color-primary: #3b82f6;
+        }
+        .bg-primary-dark { background-color: #0d1117; }
+        .bg-card { background-color: #161b22; }
+        .text-accent { color: var(--color-primary); }
+
+        .thumbnail-img.active {
+            box-shadow: 0 0 0 3px var(--color-primary);
+            opacity: 1 !important;
+        }
+        
+        .virtual-btn {
+            background: linear-gradient(90deg, #3b82f6 0%, #1d4ed8 100%);
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+            transition: all 0.3s ease;
+        }
+        .virtual-btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
+        }
+
+        .color-option-btn.selected {
+            box-shadow: 0 0 0 3px white;
+            transform: scale(1.1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #0d1117 0%, #1a1f2e 100%);
+            border-bottom: 1px solid #3b82f6;
+        }
+    </style>
+</head>
+<body class="bg-primary-dark text-gray-100 min-h-screen antialiased">
+
+   <header class="navbar sticky top-0 z-50 bg-card shadow-xl border-b border-gray-700 text-white">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-circle text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h7" />
+        </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-card text-white rounded-box z-50 mt-3 w-52 p-2 shadow-xl border border-gray-700">
+        <li><a class="hover:bg-gray-800">AURORA S1</a></li>
+        <li><a class="hover:bg-gray-800">GHOST R</a></li>
+        <li><a class="hover:bg-gray-800">VOLTA E</a></li>
+        <li><a class="hover:bg-gray-800">TITAN X</a></li>
+        <li><a class="hover:bg-gray-800">PHOENIX GT</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="navbar-center">
+    <a class=" text-3xl font-extrabold tracking-wider text-white">
+      🏎️ LUX MOTORS
+    </a>
+  </div>
+
+  <div class="navbar-end">
+    <button class="btn btn-ghost btn-circle text-white">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none"
+        viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+      </svg>
+    </button>
+
+    <button class="btn btn-ghost btn-circle text-white">
+      <div class="indicator">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11
+               a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341
+               C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595
+               1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+        </svg>
+        <span class="badge badge-xs badge-primary indicator-item"></span>
+      </div>
+    </button>
+  </div>
+   </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-20 text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-6xl font-extrabold mb-6 text-white">Premium Avtomobillar</h2>
+            <p class="text-xl text-gray-300 mb-8">Dunyo brend avtomobillarini kashf eting</p>
+            <a href="#AURORA-S1" class="btn text-grey font-bold py-4 px-8 rounded-lg text-lg">
+                Kolleksiyani Ko'rish
+            </a>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        
+        <!-- AURORA S1 -->
+        <section id="AURORA-S1" class="model-section mb-20 p-8 bg-card rounded-2xl shadow-2xl border border-gray-800">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div class="space-y-6">
+                    <img id="main-img-S1" src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=800&h=600&fit=crop" alt="AURORA S1" class="w-full h-auto rounded-xl shadow-lg transition-opacity duration-500">
+                    
+                    <div id="gallery-S1" class="flex space-x-4 overflow-x-auto pb-2">
+                        <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=200&h=150&fit=crop" data-color="blue" class="thumbnail-img active w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-100 border-2 border-transparent" data-model="S1">
+                        <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=200&h=150&fit=crop" data-color="white" class="thumbnail-img w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-80" data-model="S1">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=200&h=150&fit=crop" data-color="black" class="thumbnail-img w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-80" data-model="S1">
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <h2 class="text-5xl font-extrabold text-white">AURORA S1</h2>
+                    <p class="text-xl text-accent font-semibold">Limited Edition</p>
+                    
+                    <p class="text-gray-400 leading-relaxed">
+                        0 dan 100 km/soatgacha 2.9 soniyada. Katta tezlik, noyob dizayn va ilg'or texnologiya. Faqat 100 dona ishlab chiqariladi.
+                    </p>
+                    
+                    <div class="text-5xl font-bold text-accent border-b border-gray-700 pb-4">$2,500,000</div>
+
+                    <div>
+                        <h3 class="text-lg font-semibold mb-3">Rang: <span id="color-name-S1" class="font-normal text-gray-300">Ko'k</span></h3>
+                        <div id="color-selector-S1" class="flex space-x-3">
+                            <button data-color="blue" class="color-option-btn w-10 h-10 rounded-full bg-blue-600 border-2 border-white selected transition-all" data-model="S1"></button>
+                            <button data-color="white" class="color-option-btn w-10 h-10 rounded-full bg-yellow-500 border-2 border-gray-700 transition-all" data-model="S1"></button>
+                            <button data-color="black" class="color-option-btn w-10 h-10 rounded-full bg-black border-2 border-gray-700 transition-all" data-model="S1"></button>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col space-y-4 pt-4">
+                        <button class="virtual-btn text-white font-bold py-3 px-6 rounded-lg text-lg">
+                            💵 Buyurtma berish
+                        </button>
+                        <button class="order-btn bg-gray-700 text-white font-bold py-3 px-6 rounded-lg text-lg hover:bg-gray-600 transition duration-300 shadow-md">
+                            📞 Narx So'rash
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 pt-8 border-t border-gray-800">
+                <h3 class="text-3xl font-bold mb-6">Texnik Xususiyatlar</h3>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-300">
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Tezlik: <span class="font-semibold text-accent">350 km/s</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Quvvat: <span class="font-semibold text-accent">1000 ot kuchi</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Dvigatel: <span class="font-semibold text-accent">V12 Twin-Turbo</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Vazn: <span class="font-semibold text-accent">1,400 kg</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- GHOST R -->
+        <section id="GHOST-R" class="model-section mb-20 p-8 bg-card rounded-2xl shadow-2xl border border-gray-800">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div class="space-y-6">
+                    <img id="main-img-GR" src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&h=600&fit=crop" alt="GHOST R" class="w-full h-auto rounded-xl shadow-lg transition-opacity duration-500">
+                    <div id="gallery-GR" class="flex space-x-4 overflow-x-auto pb-2">
+                        <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=200&h=150&fit=crop" data-color="black" class="thumbnail-img active w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-100 border-2 border-transparent" data-model="GR">
+                        <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=200&h=150&fit=crop" data-color="red" class="thumbnail-img w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-80" data-model="GR">
+                        <img src="https://images.unsplash.com/photo-1514316454349-750a7fd3da3a?w=200&h=150&fit=crop" data-color="gray" class="thumbnail-img w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-80" data-model="GR">
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <h2 class="text-5xl font-extrabold text-white">GHOST R</h2>
+                    <p class="text-xl text-accent font-semibold">Performance Series</p>
+                    <p class="text-gray-400 leading-relaxed">
+                        Sinfidagi eng yengil shassi. Trassa uchun maxsus ishlab chiqilgan, lekin kundalik haydashga yaroqli. Har bir detal tezlik uchun optimallashtirilgan.
+                    </p>
+                    <div class="text-5xl font-bold text-accent border-b border-gray-700 pb-4">$1,200,000</div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-3">Rang: <span id="color-name-GR" class="font-normal text-gray-300">Qora</span></h3>
+                        <div id="color-selector-GR" class="flex space-x-3">
+                            <button data-color="black" class="color-option-btn w-10 h-10 rounded-full bg-black border-2 border-white selected transition-all" data-model="GR"></button>
+                            <button data-color="red" class="color-option-btn w-10 h-10 rounded-full bg-red-600 border-2 border-gray-700 transition-all" data-model="GR"></button>
+                            <button data-color="gray" class="color-option-btn w-10 h-10 rounded-full bg-gray-500 border-2 border-gray-700 transition-all" data-model="GR"></button>
+                        </div>
+                    </div>
+                    <div class="flex flex-col space-y-4 pt-4">
+                        <button class="virtual-btn text-white font-bold py-3 px-6 rounded-lg text-lg">🎥 Virtual Ko'rik</button>
+                        <button class="order-btn bg-gray-700 text-white font-bold py-3 px-6 rounded-lg text-lg hover:bg-gray-600 transition duration-300 shadow-md">📞 Narx So'rash</button>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-gray-800">
+                <h3 class="text-3xl font-bold mb-6">Texnik Xususiyatlar</h3>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-300">
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Tezlik: <span class="font-semibold text-accent">320 km/s</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Quvvat: <span class="font-semibold text-accent">850 ot kuchi</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Dvigatel: <span class="font-semibold text-accent">V10 Turbo</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Vazn: <span class="font-semibold text-accent">1,250 kg</span></li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- VOLTA E -->
+        <section id="VOLTA-E" class="model-section mb-20 p-8 bg-card rounded-2xl shadow-2xl border border-gray-800">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div class="space-y-6">
+                    <img id="main-img-VE" src="https://images.unsplash.com/photo-1617704548623-340376564e68?w=800&h=600&fit=crop" alt="VOLTA E" class="w-full h-auto rounded-xl shadow-lg transition-opacity duration-500">
+                    <div id="gallery-VE" class="flex space-x-4 overflow-x-auto pb-2">
+                        <img src="https://images.unsplash.com/photo-1617704548623-340376564e68?w=200&h=150&fit=crop" data-color="silver" class="thumbnail-img active w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-100 border-2 border-transparent" data-model="VE">
+                        <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=200&h=150&fit=crop" data-color="white" class="thumbnail-img w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-80" data-model="VE">
+                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=200&h=150&fit=crop" data-color="blue" class="thumbnail-img w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-80" data-model="VE">
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <h2 class="text-5xl font-extrabold text-white">VOLTA E</h2>
+                    <p class="text-xl text-accent font-semibold">Electric Power</p>
+                    <p class="text-gray-400 leading-relaxed">
+                        To'liq elektr quvvatida ishlaydigan eng hashamatli avtomobil. Zero chiqindi va 600+ km masofa. Kelajak avtomobili bugun sizda.
+                    </p>
+                    <div class="text-5xl font-bold text-accent border-b border-gray-700 pb-4">$350,000</div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-3">Rang: <span id="color-name-VE" class="font-normal text-gray-300">Kumush</span></h3>
+                        <div id="color-selector-VE" class="flex space-x-3">
+                            <button data-color="silver" class="color-option-btn w-10 h-10 rounded-full bg-gray-400 border-2 border-white selected transition-all" data-model="VE"></button>
+                            <button data-color="white" class="color-option-btn w-10 h-10 rounded-full bg-white border-2 border-gray-700 transition-all" data-model="VE"></button>
+                            <button data-color="blue" class="color-option-btn w-10 h-10 rounded-full bg-blue-600 border-2 border-gray-700 transition-all" data-model="VE"></button>
+                        </div>
+                    </div>
+                    <div class="flex flex-col space-y-4 pt-4">
+                        <button class="virtual-btn text-white font-bold py-3 px-6 rounded-lg text-lg">🎥 Virtual Ko'rik</button>
+                        <button class="order-btn bg-gray-700 text-white font-bold py-3 px-6 rounded-lg text-lg hover:bg-gray-600 transition duration-300 shadow-md">📞 Narx So'rash</button>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-gray-800">
+                <h3 class="text-3xl font-bold mb-6">Texnik Xususiyatlar</h3>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-300">
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Tezlik: <span class="font-semibold text-accent">250 km/s</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Quvvat: <span class="font-semibold text-accent">600 ot kuchi</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Batareya: <span class="font-semibold text-accent">100 kWh</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Masofa: <span class="font-semibold text-accent">650 km</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- TITAN X -->
+        <section id="TITAN-X" class="model-section mb-20 p-8 bg-card rounded-2xl shadow-2xl border border-gray-800">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div class="space-y-6">
+                    <img id="main-img-TX" src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800&h=600&fit=crop" alt="TITAN X" class="w-full h-auto rounded-xl shadow-lg transition-opacity duration-500">
+                    <div id="gallery-TX" class="flex space-x-4 overflow-x-auto pb-2">
+                        <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=200&h=150&fit=crop" data-color="orange" class="thumbnail-img active w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-100 border-2 border-transparent" data-model="TX">
+                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=200&h=150&fit=crop" data-color="yellow" class="thumbnail-img w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-80" data-model="TX">
+                        <img src="https://images.unsplash.com/photo-1581540222194-0def2dda95b8?w=200&h=150&fit=crop" data-color="green" class="thumbnail-img w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-80" data-model="TX">
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <h2 class="text-5xl font-extrabold text-white">TITAN X</h2>
+                    <p class="text-xl text-accent font-semibold">Off-Road Beast</p>
+                    <p class="text-gray-400 leading-relaxed">
+                        Har qanday yo'lda qudratli ishlash. SUV kategoriyasidagi eng kuchli dvigatel va zamonaviy texnologiya. Sarguzasht sevuvchilar uchun ideal tanlov.
+                    </p>
+                    <div class="text-5xl font-bold text-accent border-b border-gray-700 pb-4">$450,000</div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-3">Rang: <span id="color-name-TX" class="font-normal text-gray-300">To'q sariq</span></h3>
+                        <div id="color-selector-TX" class="flex space-x-3">
+                            <button data-color="orange" class="color-option-btn w-10 h-10 rounded-full bg-orange-500 border-2 border-white selected transition-all" data-model="TX"></button>
+                            <button data-color="yellow" class="color-option-btn w-10 h-10 rounded-full bg-yellow-400 border-2 border-gray-700 transition-all" data-model="TX"></button>
+                            <button data-color="green" class="color-option-btn w-10 h-10 rounded-full bg-green-700 border-2 border-gray-700 transition-all" data-model="TX"></button>
+                        </div>
+                    </div>
+                    <div class="flex flex-col space-y-4 pt-4">
+                        <button class="virtual-btn text-white font-bold py-3 px-6 rounded-lg text-lg">🎥 Virtual Ko'rik</button>
+                        <button class="order-btn bg-gray-700 text-white font-bold py-3 px-6 rounded-lg text-lg hover:bg-gray-600 transition duration-300 shadow-md">📞 Narx So'rash</button>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-gray-800">
+                <h3 class="text-3xl font-bold mb-6">Texnik Xususiyatlar</h3>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-300">
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Tezlik: <span class="font-semibold text-accent">230 km/s</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Quvvat: <span class="font-semibold text-accent">700 ot kuchi</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Dvigatel: <span class="font-semibold text-accent">V8 Supercharged</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Vazn: <span class="font-semibold text-accent">2,200 kg</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PHOENIX GT -->
+        <section id="PHOENIX-GT" class="model-section mb-20 p-8 bg-card rounded-2xl shadow-2xl border border-gray-800">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div class="space-y-6">
+                    <img id="main-img-PG" src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=800&h=600&fit=crop" alt="PHOENIX GT" class="w-full h-auto rounded-xl shadow-lg transition-opacity duration-500">
+                    <div id="gallery-PG" class="flex space-x-4 overflow-x-auto pb-2">
+                        <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=200&h=150&fit=crop" data-color="purple" class="thumbnail-img active w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-100 border-2 border-transparent" data-model="PG">
+                        <img src="https://images.unsplash.com/photo-1600712242805-5f78671b24da?w=200&h=150&fit=crop" data-color="pink" class="thumbnail-img w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-80" data-model="PG">
+                        <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=200&h=150&fit=crop" data-color="gold" class="thumbnail-img w-24 h-16 object-cover rounded-lg cursor-pointer transition duration-300 hover:opacity-80" data-model="PG">
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <h2 class="text-5xl font-extrabold text-white">PHOENIX GT</h2>
+                    <p class="text-xl text-accent font-semibold">Gran Turismo Masterpiece</p>
+                    <p class="text-gray-400 leading-relaxed">
+                        Uzoq masofali sayohatlar uchun mukammal. Hashamatli interer, yuqori qulaylik va ajoyib tezlik. Biznes va zavqni birlashtiradigan avtomobil.
+                    </p>
+                    <div class="text-5xl font-bold text-accent border-b border-gray-700 pb-4">$890,000</div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-3">Rang: <span id="color-name-PG" class="font-normal text-gray-300">Binafsha</span></h3>
+                        <div id="color-selector-PG" class="flex space-x-3">
+                            <button data-color="purple" class="color-option-btn w-10 h-10 rounded-full bg-purple-600 border-2 border-white selected transition-all" data-model="PG"></button>
+                            <button data-color="pink" class="color-option-btn w-10 h-10 rounded-full bg-pink-500 border-2 border-gray-700 transition-all" data-model="PG"></button>
+                            <button data-color="gold" class="color-option-btn w-10 h-10 rounded-full bg-yellow-600 border-2 border-gray-700 transition-all" data-model="PG"></button>
+                        </div>
+                    </div>
+                    <div class="flex flex-col space-y-4 pt-4">
+                        <button class="virtual-btn text-white font-bold py-3 px-6 rounded-lg text-lg">🎥 Virtual Ko'rik</button>
+                        <button class="order-btn bg-gray-700 text-white font-bold py-3 px-6 rounded-lg text-lg hover:bg-gray-600 transition duration-300 shadow-md">📞 Narx So'rash</button>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-gray-800">
+                <h3 class="text-3xl font-bold mb-6">Texnik Xususiyatlar</h3>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-300">
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Tezlik: <span class="font-semibold text-accent">310 km/s</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Quvvat: <span class="font-semibold text-accent">750 ot kuchi</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Dvigatel: <span class="font-semibold text-accent">V8 Biturbo</span></li>
+                    <li class="p-3 bg-gray-800 rounded-lg flex justify-between">Vazn: <span class="font-semibold text-accent">1,800 kg</span></li>
+                </ul>
+            </div>
+        </section>
+                
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-card border-t border-gray-700 py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h3 class="text-2xl font-bold mb-4">LUX MOTORS</h3>
+            <p class="text-gray-400 mb-6">Premium avtomobillar dunyosiga xush kelibsiz</p>
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="#" class="text-gray-400 hover:text-accent transition">Facebook</a>
+                <a href="#" class="text-gray-400 hover:text-accent transition">Instagram</a>
+                <a href="#" class="text-gray-400 hover:text-accent transition">YouTube</a>
+                <a href="#" class="text-gray-400 hover:text-accent transition">LinkedIn</a>
+            </div>
+            <p class="text-gray-500">© 2024 LUX MOTORS. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
